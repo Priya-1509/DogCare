@@ -1,0 +1,32 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="${dog.id} == null ? 'Add Dog' : 'Edit Dog'"></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 th:text="${dog.id} == null ? 'Add Dog' : 'Edit Dog'"></h1>
+    <form th:action="@{/dogs/save}" th:object="${dog}" method="post">
+      <input type="hidden" th:field="*{id}"/>
+      <label>Name: <input type="text" th:field="*{name}" required/></label>
+      <label>Breed: <input type="text" th:field="*{breed}" required/></label>
+      <label>Age: <input type="number" th:field="*{age}" min="0" required/></label>
+      <label>Vaccination Status:
+        <select th:field="*{vaccinationStatus}">
+          <option value="Vaccinated">Vaccinated</option>
+          <option value="Not Vaccinated">Not Vaccinated</option>
+        </select>
+      </label>
+      <label>Owner Name: <input type="text" th:field="*{ownerName}"/></label>
+      <label>Owner Contact: <input type="text" th:field="*{ownerContact}"/></label>
+      <div class="form-actions">
+        <button type="submit">Save</button>
+        <a href="/dogs/">Cancel</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

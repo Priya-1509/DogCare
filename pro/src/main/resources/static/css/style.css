@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background:#f4f6f8; color:#333; margin:0; padding:20px;}
+.container{ max-width:900px; margin:0 auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.08);}
+h1{ margin-top:0;}
+table{ width:100%; border-collapse:collapse; margin-top:10px;}
+th,td{ padding:8px 10px; border-bottom:1px solid #e6e9ee; text-align:left;}
+.controls{ display:flex; justify-content:space-between; align-items:center; gap:10px;}
+.search-form input{ margin-right:6px;}
+.btn{ display:inline-block; padding:8px 12px; background:#0b5ed7; color:white; text-decoration:none; border-radius:4px;}
+.actions a{ text-decoration:none; color:#0b5ed7;}
+label{ display:block; margin:8px 0;}
+input[type=text], input[type=number], input[type=password], input[type=email], select{ width:100%; padding:8px; box-sizing:border-box;}
+.form-actions{ margin-top:12px;}
